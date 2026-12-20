@@ -1,3 +1,9 @@
+:root {
+  --color-dark-violet: hsl(256, 26%, 20%);
+  --color-off-white: hsl(0, 0%, 98%);
+  --color-gray-violet: hsl(273, 4%, 51%);
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -26,7 +32,7 @@ body{
 }
 .nav ul li a{
   text-decoration: none;
-  color: hsl(273, 4%, 51%);
+  color: var(--color-gray-violet);
   text-transform: uppercase;
   margin-left: 1rem;
   font-family: "Karla", sans-serif;
@@ -43,7 +49,7 @@ body{
   display: none;
 }
 .hero-section{
-  background-color: hsl(256, 26%, 20%);
+  background-color: var(--color-dark-violet);
   display: flex;
   align-items: center;
   padding: 3rem  7rem;
@@ -68,7 +74,7 @@ body{
 
 .intro-section::before{
   content: "";
-  background-color: hsl(0, 0%, 98%);
+  background-color: var(--color-off-white);
   width: 110px;
   height: 1px;
   display: block;
@@ -76,14 +82,14 @@ body{
 .main-title{
   font-family: "DM Serif Display",
     serif;
-  color: hsl(0, 0%, 98%);
+  color: var(--color-off-white);
   padding-top: 1.8rem;
   font-weight: 400;
   font-size: 3rem;
   margin-bottom: 1rem;
 }
 .description{
-  color: hsl(0, 0%, 98%);
+  color: var(--color-off-white);
   font-family: "Karla",
     sans-serif;
   font-size: 16px;
@@ -93,9 +99,9 @@ body{
 .view-btn{
   border: 1px solid hsl(0, 0%, 98%);
   font-family: "Karla" , sans-serif;
-  background-color: hsl(256, 26%, 20%);
+  background-color: var(--color-dark-violet);
   text-transform: uppercase;
-  color: hsl(0, 0%, 98%);
+  color: var(--color-off-white);
   padding:0.6rem;
 }
 .hero-image{
@@ -119,7 +125,7 @@ body{
   background-color: hsl(270, 9%, 17%);
 }
 .stand-out{
-  margin: 12rem 7rem 7rem 7rem;
+  margin: 12rem 7rem 7rem;
 }
 .stand-heading{
   margin-top: 2rem;
@@ -157,7 +163,7 @@ body{
   margin-bottom: 1rem;
 }
 .stand-description{
-  color: hsl(273, 4%, 51%);
+  color: var(--color-gray-violet);
   font-weight: 400;
   font-style: normal;
   font-family: "Karla",
@@ -165,8 +171,8 @@ body{
   line-height: 1.5;
 }
 .banner{
-  margin: 0 7rem 6rem 7rem;
-  background-color: hsl(256, 26%, 20%);
+  margin: 0 7rem 6rem;
+  background-color: var(--color-dark-violet);
   height: 180px;
   color: white;
   font-family: "DM Serif Display",
@@ -189,8 +195,8 @@ body{
   font-size: 2rem;
 }
 .footer{
-  background-color: hsl(0, 0%, 98%);
-  padding: 2rem 7rem 2rem 7rem;
+  background-color: var(--color-off-white);
+  padding: 2rem 7rem;
   position: relative;
 }
 .footer-pattern{
@@ -228,7 +234,7 @@ body{
     sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: hsl(273, 4%, 51%);
+  color: var(--color-gray-violet);
   margin-bottom: 1rem;
   text-transform: uppercase;
   font-size: 13px;
@@ -242,7 +248,7 @@ body{
 }
 .nav-lists li a{
   text-decoration: none;
-  color: hsl(256, 26%, 20%);
+  color: var(--color-dark-violet);
   text-transform: uppercase;
   font-family: "Karla",
     sans-serif;
@@ -285,7 +291,7 @@ body{
     top: 68px;
     z-index: 1000;
     flex-direction: column;
-    background-color: hsl(256, 26%, 20%);
+    background-color: var(--color-dark-violet);
     display: flex;
     width: 100vw;
     height: 100vh;
